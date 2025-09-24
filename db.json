@@ -1,0 +1,109 @@
+{
+  "huawei": [
+    {
+      "id": "H1",
+      "nombre": "Huawei P60 Pro",
+      "precio": 750,
+      "imagen": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/phones/p60-pro/rococo-pearl.png",
+      "descripcion": "Huawei P60 Pro con cámara XMAGE de 48 MP, pantalla OLED LTPO 120 Hz y carga rápida de 88W."
+    },
+    {
+      "id": "H2",
+      "nombre": "Huawei Mate 50 Pro",
+      "precio": 900,
+      "imagen": "https://cdn.smart-gsm.com/img/picture/big/huawei-mate-50-pro.jpg",
+      "descripcion": "Huawei Mate 50 Pro con procesador Snapdragon 8+ Gen 1, cámara cuádruple y resistencia IP68."
+    },
+    {
+      "id": "H3",
+      "nombre": "Huawei Nova 11 Pro",
+      "precio": 650,
+      "imagen": "https://www.blogtecno.mx/wp-content/uploads/2024/07/D_NQ_NP_867601-MLA72055145901_102023-F.jpg",
+      "descripcion": "Huawei Nova 11 Pro con diseño premium, cámara frontal dual y pantalla OLED de 120 Hz."
+    },
+    {
+      "id": "H4",
+      "nombre": "Huawei P50 Pro",
+      "precio": 700,
+      "imagen": "https://www.peru-smart.com/wp-content/uploads/2023/08/CELU609NEGRO-256GB.jpg",
+      "descripcion": "Huawei P50 Pro con cámara Leica cuádruple de 50 MP, Snapdragon 888 y pantalla OLED curva."
+    },
+    {
+      "id": "H5",
+      "nombre": "Huawei P40 Pro",
+      "precio": 650,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrISXtP2zjhUeX28MmvLnV2DHYPi5gIwxNjg&s",
+      "descripcion": "Huawei P40 Pro con cámara Ultra Vision Leica y zoom digital de hasta 50x."
+    },
+    {
+      "id": "H6",
+      "nombre": "Huawei Mate 40 Pro",
+      "precio": 680,
+      "imagen": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/mate40-pro/list-img/silver.png",
+      "descripcion": "Huawei Mate 40 Pro con procesador Kirin 9000, cámara Leica y pantalla de 90 Hz."
+    },
+    {
+      "id": "H7",
+      "nombre": "Huawei Nova 10 Pro",
+      "precio": 580,
+      "imagen": "https://i.blogs.es/6348c4/huawei-nova-10-frente/450_1000.jpg",
+      "descripcion": "Huawei Nova 10 Pro con doble cámara selfie de 60 MP y carga rápida de 100W."
+    },
+    {
+      "id": "H8",
+      "nombre": "Huawei Mate Xs 2",
+      "precio": 1800,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeyv2JIkYL1LoUh4mh3NAum8n_YV-VciJUZK5krwzbN4_1qkCOWwByYf6CL8-R31_YLhA&usqp=CAU",
+      "descripcion": "Huawei Mate Xs 2 plegable con pantalla OLED flexible y cámara cuádruple de 50 MP."
+    },
+    {
+      "id": "H9",
+      "nombre": "Huawei Y9a",
+      "precio": 320,
+      "imagen": "https://www.peru-smart.com/wp-content/uploads/2023/08/CELU343PLATA-128GB.jpg",
+      "descripcion": "Huawei Y9a con cámara emergente de 16 MP, pantalla FullView y batería de 4200 mAh."
+    },
+    {
+      "id": "H10",
+      "nombre": "Huawei Y8p",
+      "precio": 250,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlu28C8fmlaZCAVvKY76TL2mOfX1gnZ0GxPA&s",
+      "descripcion": "Huawei Y8p con pantalla OLED de 6.3” y cámara triple de 48 MP."
+    },
+    {
+      "id": "H11",
+      "nombre": "Huawei Y7a",
+      "precio": 200,
+      "imagen": "https://www.celulares.com/fotos/huawei-y7a-87827-g-alt.jpg",
+      "descripcion": "Huawei Y7a con batería de 5000 mAh y carga rápida de 22.5W."
+    },
+    {
+      "id": "H12",
+      "nombre": "Huawei P30 Pro",
+      "precio": 400,
+      "imagen": "https://media.falabella.com/falabellaPE/137169537_01/w=1500,h=1500,fit=pad",
+      "descripcion": "Huawei P30 Pro con zoom óptico 5x y cámara Leica de 40 MP."
+    },
+    {
+      "id": "H13",
+      "nombre": "Huawei Mate 30 Pro",
+      "precio": 450,
+      "imagen": "https://pe.celulares.com/fotos/huawei-mate-30-pro-5g-83969-g-alt.jpg",
+      "descripcion": "Huawei Mate 30 Pro con pantalla curva Horizon Display y cámara cuádruple de 40 MP."
+    },
+    {
+      "id": "H14",
+      "nombre": "Huawei Y6p",
+      "precio": 180,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_678955-MLA43752501074_102020-O.webp",
+      "descripcion": "Huawei Y6p con batería de 5000 mAh y cámara triple de 13 MP."
+    },
+    {
+      "id": "H15",
+      "nombre": "Huawei Nova 8i",
+      "precio": 300,
+      "imagen": "https://pe.celulares.com/fotos/huawei-nova-8i-91955-g-alt.jpg",
+      "descripcion": "Huawei Nova 8i con cámara cuádruple de 64 MP y carga rápida de 66W."
+    }
+  ]
+}
